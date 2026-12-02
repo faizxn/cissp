@@ -256,4 +256,23 @@ Attacks Based on Design or Coding Flaws
 	Rootkits
 	Incremental Attacks
 		
-	
+
+
+###Chapter 10 : Physical Security Requirements ### 
+Domain 3.0: Security Architecture and Engineering
+3.8 Apply security principles to site and facility design
+3.9 Design site and facility security controls
+3.9.1 Wiring closets/intermediate distribution frame
+3.9.2 Server rooms/data centers
+3.9.3 Media storage facilities
+3.9.4 Evidence storage
+3.9.5 Restricted and work area security
+3.9.6 Utilities and Heating, Ventilation, and Air Conditioning (HVAC)
+3.9.7 Environmental issues (e.g., natural disasters, man-made)
+3.9.8 Fire prevention, detection, and suppression
+3.9.9 Power (e.g., redundant, backup)
+
+Domain 7: Security Operations
+7.14 Implement and manage physical security
+7.14.1 Perimeter security controls
+7.14.2 Internal security controls
